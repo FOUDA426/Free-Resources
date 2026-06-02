@@ -1,0 +1,5 @@
+
+body{background:#0d1117;color:white;font-family:Segoe UI;margin:0;padding:20px}
+nav{padding:15px} a{color:#00e5ff;margin-right:10px}
+.card{background:#161b22;border:1px solid #00e5ff;border-radius:12px;padding:20px}
+#matrix{position:fixed;inset:0;z-index:-1}
